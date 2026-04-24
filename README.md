@@ -52,5 +52,9 @@ This project can contribute to improving early warning systems in earthquake-pro
 - Extracted meaningful insights from data  
 - Connected AI with real-world disaster problems
 
+## Tsunami Prediction Extension
+
+The model was extended to classify whether an earthquake could generate a tsunami. This enhances the system’s real-world application in disaster management.
+
 ## Author
 Avi
